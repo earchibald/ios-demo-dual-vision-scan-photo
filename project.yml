@@ -1,0 +1,25 @@
+name: DualVisionInventoryDemo
+options:
+  bundleIdPrefix: com.demo
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "26"
+
+targets:
+  DualVisionInventoryDemo:
+    type: application
+    platform: iOS
+    sources:
+      - DualVisionInventoryDemo
+    info:
+      path: DualVisionInventoryDemo/Info.plist
+      properties:
+        UILaunchScreen: {}
+        NSCameraUsageDescription: "This app uses the camera to scan barcodes, QR codes, and photograph items for identification."
+    settings:
+      base:
+        SWIFT_VERSION: "6.2"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        PRODUCT_BUNDLE_IDENTIFIER: com.demo.DualVisionInventoryDemo
+        DEVELOPMENT_TEAM: LMMVWL22J9
+        CODE_SIGN_STYLE: Automatic
